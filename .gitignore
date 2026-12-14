@@ -1,0 +1,8 @@
+# Generated reports can contain internal VM and host names
+reports/
+
+# Never commit credentials
+*.cred
+*.credential
+*.xml
+.env
